@@ -1,0 +1,135 @@
+.gradient-background {
+  background: linear-gradient(300deg, #00bfff, #ff4c68, #ef8172);
+  background-size: 180% 180%;
+  animation: gradient-animation 18s ease infinite;
+}
+
+@keyframes gradient-animation {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.icon-square {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.75rem;
+}
+
+.profile-img {
+  height: 100px;
+  border-radius: 50%;
+}
+
+#title {
+  padding: 5% 15%; /* Adds the margin around the text and image */
+  color: white;
+}
+
+.title-image {
+  width: 250px; /* Constrains the phone size */
+  /* If you want the 'tilted' look from the goal: */
+  transform: rotate(25deg); 
+}
+
+.big-heading {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 900;
+  font-size: 3.5rem;
+  line-height: 1.5;
+}
+
+#features {
+  padding: 7% 15%;
+  background-color: #fff;
+  position: relative; /* Ensures it sits above the title gradient if needed */
+  text-align: center;
+}
+
+.feature-box {
+  padding: 5%; /* Adds space between the three columns */
+}
+
+.feature-box h3 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+}
+
+.feature-box p {
+  color: #8f8f8f;
+}
+
+#testimonial {
+  text-align: center;
+  background-color: #ef8172; /* Or keep your gradient */
+  color: #fff;
+  padding: 7% 15%;
+}
+
+.testimonial-text {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 700;
+  font-size: 2rem;
+  line-height: 1.5;
+}
+
+.testimonial-image {
+  width: 10%; /* Makes the dog image small */
+  border-radius: 100%; /* Makes it a circle */
+  margin: 20px;
+}
+
+.press-logo {
+  width: 15%; /* Keeps TechCrunch, Mashable, etc. small and in a line */
+  margin: 20px 20px 50px;
+}
+
+#pricing {
+  padding: 100px 15%;
+  text-align: center;
+}
+
+.pricing-column {
+  padding: 3% 2%; /* Adds space between the cards */
+}
+
+.price-text {
+  font-size: 3rem;
+  line-height: 1.5;
+}
+
+.card {
+  border-radius: 10px;
+  overflow: hidden; /* Ensures header background stays within rounded corners */
+}
+
+#footer {
+  padding: 5% 15%;
+  text-align: left;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+#footer h5 {
+  color: #fff;
+  margin-bottom: 1.5rem;
+}
+
+#footer ul li {
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+}
+
+.footer-box {
+  padding: 20px;
+}
+
+/* --- Helper Class for Buttons --- */
+.download-button {
+  margin: 5% 3% 5% 0;
+}

@@ -1,0 +1,93 @@
+:root{
+    --bg:#220a45;
+    --bg2:#16062f;
+    --panel:#2d1156;--panel2:#3a156f;--accent:#ff9d43;--text:#f5ecff;--muted:#c8b7ea}
+
+*{
+    box-sizing:border-box
+}
+
+body{
+    margin:0;
+    font-family:Arial,Helvetica,sans-serif;
+    background:linear-gradient(180deg,var(--bg),var(--bg2));color:var(--text)
+}
+
+.navbar,.footer{
+    background:rgba(18,8,40,.94)!important;
+    backdrop-filter:blur(8px)
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center
+}
+
+.section-pad{
+    padding:80px 0
+}
+
+.card-panel{
+    background:linear-gradient(180deg,var(--panel),var(--panel2));
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:18px;
+    box-shadow:0 10px 30px rgba(0,0,0,.22)
+}
+
+.btn-accent{
+    background:var(--accent);
+    color:#1b1033;
+    border:none;
+    font-weight:700
+}
+.btn-accent:hover{
+    background:#ffb86b;
+    color:#1b1033
+}
+
+.text-muted-custom{
+    color:var(--muted)
+}
+
+.skillbar{
+    height:10px;
+    background:#4a2a7a;
+    border-radius:999px;
+    overflow:hidden}
+    
+.skillbar>span{
+    display:block;
+    height:100%;
+    background:linear-gradient(90deg,#ff9f43,#ffd28a)
+}
+
+.portfolio-img{
+    height:160px;
+    border-radius:12px
+}
+.form-control,.form-select{
+    background:#3a2263;
+    border:1px solid rgba(255,255,255,.12);color:var(--text)
+}
+
+.form-control:focus,.form-select:focus{
+    background:#3a2263;color:var(--text);
+    border-color:var(--accent);
+    box-shadow:none
+}
+
+.logo-dot{
+    display:inline-block;
+    width:30px;
+    height:30px;
+    border-radius:50%;
+    background:var(--accent);
+    margin:auto;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+    display:block;
+}
